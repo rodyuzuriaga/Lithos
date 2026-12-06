@@ -1,0 +1,63 @@
+:root {
+  --bg-canvas: #000000;
+  --bg-panel: rgba(10, 11, 13, 0.92);
+  --bg-surface: #0f1014;
+  --bg-elevated: #16181d;
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-active: rgba(255, 255, 255, 0.10);
+
+  --border-subtle: #1f2228;
+  --border-strong: #2d313a;
+
+  --text-primary: #f4f5f7;
+  --text-secondary: #989da6;
+  --text-muted: #626770;
+
+  --accent: #0066ff;
+  --accent-hover: #0052cc;
+  --accent-cyan: #47b3d9;
+  --accent-mint: #8effb4;
+  --accent-border: #3385ff;
+
+  --warn: #d97706;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --ok: #10b981;
+
+  --motion-fast: 120ms;
+  --motion-normal: 180ms;
+  --motion-slow: 280ms;
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter_regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter_medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter_semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter_bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

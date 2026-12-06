@@ -1,0 +1,8 @@
+Orchard-main/
+target/
+ui/node_modules/
+ui/dist/
+src-tauri/gen/
+Lithos.exe
+LithosSetup.exe
+.DS_Store
